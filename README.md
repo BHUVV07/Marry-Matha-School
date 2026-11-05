@@ -219,3 +219,4 @@ For production deployment with Supabase, run the SQL script located at [`supabas
 * **Institution:** Mary Matha School, Ripponpet, Shimoga - 577426, Karnataka.
 * **UDISE Code:** 29150224207
 * **All Rights Reserved.** Built for the Mary Matha School Digital Ecosystem.
+
