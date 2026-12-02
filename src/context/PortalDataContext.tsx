@@ -458,7 +458,7 @@ export const PortalDataProvider: React.FC<{ children: React.ReactNode }> = ({ ch
         parentName: applicant.parentName,
         parentPhone: applicant.parentPhone,
         parentEmail: applicant.parentEmail,
-        address: applicant.address || "Civil Lines, Nagpur",
+        address: applicant.address || "Ripponpet, Hosanagara, Shimoga",
         emergencyContact: applicant.parentPhone,
         busRoute: "Route 1",
         house: "St. Gabriel (Blue)",

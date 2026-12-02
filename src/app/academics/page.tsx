@@ -24,29 +24,29 @@ import { schoolConfig } from "@/config/schoolInfo";
 export const metadata: Metadata = {
   title: "Academic Programs & Curriculum Framework",
   description:
-    "Explore academic programs, grade wings, curriculum architecture, teaching methodologies, learning support, and assessment frameworks at Mary Matha Primary School.",
+    "Explore English-medium academic programs following the Karnataka State Government curriculum from Pre-KG to Grade 3 (expanding LKG to 5th Class in 2027–28) at Mary Matha English Medium School, Ripponpet.",
 };
 
 const curriculumPillars = [
   {
-    title: "Foundational Literacy & Numeracy",
-    desc: "Rigorous phonics, reading comprehension, mathematical number-sense, and mental calculation from earliest grades.",
-    focus: "Grades Pre-Primary – 3",
+    title: "Early Childhood & Foundational Literacy",
+    desc: "Activity-based English phonics, joyful storytelling, number sense, fine motor development, and value education.",
+    focus: "Pre-KG, LKG & UKG (Running)",
   },
   {
-    title: "Experiential Inquiry & STEM",
-    desc: "Hands-on science demonstrations, biological observation, foundational logic, and laboratory inquiry.",
-    focus: "Grades 4 – 8",
+    title: "Communicative English & Core Numeracy",
+    desc: "Dedicated Communicative English Teacher guidance, Karnataka State curriculum reading, writing, mathematics, and environmental studies.",
+    focus: "Grades 1 – 3 (Running)",
   },
   {
-    title: "Analytical Depth & Communication",
-    desc: "Structured debate, essay composition, social studies investigations, and interdisciplinary analysis.",
-    focus: "Grades 6 – 10",
+    title: "Experiential STEM & Digital Discovery",
+    desc: "Hands-on Science Lab, Maths Lab, Smart Room, and Computer Lab exploration for advancing primary learners.",
+    focus: "Grades 4 – 5 (2027–28 Admissions)",
   },
   {
-    title: "Scholastic Discipline & Board Readiness",
-    desc: "Focused assessment preparation, timed writing practice, conceptual reinforcement, and career orientation.",
-    focus: "Grades 9 – 10",
+    title: "Progressive Secondary Roadmap",
+    desc: "Planned structured academic growth extending up to 10th Standard under the Karnataka State Government curriculum.",
+    focus: "Up to Grade 10 (Future Vision)",
   },
 ];
 
@@ -112,7 +112,7 @@ export default function AcademicsPage() {
               href="/admissions"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
             >
-              <span>Enrol for 2025–26</span>
+              <span>Enrol for 2027–28 (LKG–5th)</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
@@ -135,13 +135,13 @@ export default function AcademicsPage() {
               </div>
               <div>
                 <span className="text-xs font-bold text-amber-700 uppercase tracking-wider">
-                  Karnataka State Board Recognition & School Code
+                  Karnataka State Government Curriculum
                 </span>
                 <h3 className="text-base sm:text-lg font-bold text-slate-900 mt-0.5">
-                  Karnataka State Board (KSEAB) • School Code: {schoolConfig.schoolCode}
+                  English Medium • Managed by S.A.B.S. Sisters
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-2xl leading-relaxed">
-                  {schoolConfig.affiliationNotice} Instruction is conducted in English medium with an intimate <strong>15:1 student-teacher ratio</strong> across 4 core classrooms, providing individualized attention and solid foundational preparation for SSLC state examinations.
+                  {schoolConfig.affiliationNotice} Currently running <strong>Pre-KG to Grade 3</strong> with <strong>110 students</strong>, opening admissions for <strong>LKG to 5th Class (2027–2028)</strong>, and progressing toward <strong>LKG to 10th Standard</strong>.
                 </p>
               </div>
             </div>

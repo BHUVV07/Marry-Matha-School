@@ -94,10 +94,10 @@ export default function ParentReceiptsPage() {
               <div className="flex items-start justify-between pb-4 border-b-2 border-slate-900 mb-4">
                 <div>
                   <h2 className="text-base font-heading font-bold text-slate-900">
-                    Mary Matha Primary School
+                    Mary Matha English Medium School
                   </h2>
                   <p className="text-[11px] text-slate-500">
-                    Affiliated Institution • Wardha Road, Civil Lines, Nagpur
+                    S.A.B.S. Management • Ripponpet, Hosanagara Taluk, Shimoga - 577426
                   </p>
                   <p className="text-[10px] text-slate-400 font-mono mt-0.5">
                     Official Fee E-Receipt & Acknowledgement

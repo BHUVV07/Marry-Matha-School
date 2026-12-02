@@ -95,16 +95,16 @@ const faqs = [
     a: "In accordance with standard educational guidelines, children entering Nursery should generally be 3 years of age, Lower KG 4 years, Upper KG 5 years, and Grade 1 should have attained 6 years as of the beginning of the academic session.",
   },
   {
-    q: "What curriculum or syllabus does Mary Matha School follow?",
-    a: "Mary Matha School follows the Karnataka State Board (KSEAB) English-medium curriculum across Primary and Secondary grades (School Code / UDISE: 29150224207), prioritizing language fluency, foundational STEM, and moral character development.",
+    q: "What curriculum or syllabus does Mary Matha English Medium School follow?",
+    a: "Mary Matha English Medium School follows the Karnataka State Government curriculum in English medium, supported by a dedicated Communicative English Teacher, Smart Room, Science Lab, Maths Lab, and Computer Lab.",
   },
   {
-    q: "Are boarding and residential options available for students?",
-    a: "Yes. In addition to day scholars, Mary Matha School provides boarding facilities overseen with personal care and discipline under the supervision of Sister Gracelin and administrative staff.",
+    q: "Which classes are currently running and open for 2027–2028 admissions?",
+    a: "Currently, classes from Pre-KG to Grade 3 are running smoothly with 110 students. For the upcoming 2027–2028 academic session, admissions are open from LKG to 5th Class, with future plans to expand up to 10th Standard.",
   },
   {
-    q: "What is the student-teacher ratio at Mary Matha School?",
-    a: "We maintain an intimate 15:1 student-teacher ratio across our 4 core classrooms. This small ratio allows our teachers to provide continuous individualized mentorship and track each student's progress attentively.",
+    q: "Who manages Mary Matha English Medium School?",
+    a: "The school is managed by the Sisters of Adoration of the Blessed Sacrament (S.A.B.S.), whose head office is situated at Pala, Kottayam District, Kerala. On campus, it is led by Mother Superior Sr. Mareena Njarakattil, Manager Sr. Mercy Thadathikkunnel, and Headmistress Sr. Jubit Kollakombil.",
   },
   {
     q: "Can parents visit the campus prior to taking admission?",
@@ -244,8 +244,8 @@ export default function AdmissionsPage() {
       {/* Hero Section */}
       <HeroSection
         badge={schoolConfig.admissions.statusLabel}
-        title="Admissions for Academic Session 2025–26"
-        subtitle="Embark on an inspiring educational journey. Discover our transparent admission procedure, eligibility guidelines, and submit an online enquiry."
+        title="Admissions for Academic Session 2027–28"
+        subtitle="Admissions open from LKG to 5th Class! Call +91 81472 62014 or submit an online enquiry below for Mary Matha English Medium School, Ripponpet."
         breadcrumbs={[{ label: "Admissions" }]}
         actions={
           <div className="flex flex-wrap gap-3">
@@ -273,7 +273,7 @@ export default function AdmissionsPage() {
             <div className="flex items-center gap-3">
               <span className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
               <p className="text-sm font-semibold text-school-900">
-                {schoolConfig.admissions.statusLabel} — Seats available across Pre-Primary to Secondary Wing.
+                {schoolConfig.admissions.statusLabel} — Currently running Pre-KG to Grade 3; expanding up to Grade 5 in 2027–28. Contact: +91 81472 62014
               </p>
             </div>
             <span className="text-xs font-mono text-school-700 bg-white px-3 py-1.5 rounded-lg border border-school-200">
@@ -581,19 +581,14 @@ export default function AdmissionsPage() {
                         )}
                       >
                         <option value="">Select Applying Class</option>
-                        <option value="Nursery">Pre-Primary — Nursery</option>
-                        <option value="LKG">Pre-Primary — Lower KG</option>
-                        <option value="UKG">Pre-Primary — Upper KG</option>
-                        <option value="Grade 1">Grade 1</option>
-                        <option value="Grade 2">Grade 2</option>
-                        <option value="Grade 3">Grade 3</option>
-                        <option value="Grade 4">Grade 4</option>
-                        <option value="Grade 5">Grade 5</option>
-                        <option value="Grade 6">Grade 6</option>
-                        <option value="Grade 7">Grade 7</option>
-                        <option value="Grade 8">Grade 8</option>
-                        <option value="Grade 9">Grade 9</option>
-                        <option value="Grade 10">Grade 10</option>
+                        <option value="Pre-KG">Pre-Primary — Pre-KG</option>
+                        <option value="LKG">Pre-Primary — LKG (2027–28 Open)</option>
+                        <option value="UKG">Pre-Primary — UKG (2027–28 Open)</option>
+                        <option value="Grade 1">1st Standard / Grade 1 (2027–28 Open)</option>
+                        <option value="Grade 2">2nd Standard / Grade 2 (2027–28 Open)</option>
+                        <option value="Grade 3">3rd Standard / Grade 3 (2027–28 Open)</option>
+                        <option value="Grade 4">4th Standard / Grade 4 (2027–28 Open)</option>
+                        <option value="Grade 5">5th Standard / Grade 5 (2027–28 Open)</option>
                       </select>
                       {errors.applyingClass && (
                         <p className="text-xs text-rose-500 mt-1">{errors.applyingClass}</p>
@@ -796,7 +791,7 @@ export default function AdmissionsPage() {
 
                 <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <p className="text-xs text-slate-500">
-                    Submission connects to the MMPS Admissions Queue.
+                    Submission connects to the Mary Matha Admissions Desk (+91 81472 62014).
                   </p>
 
                   <button

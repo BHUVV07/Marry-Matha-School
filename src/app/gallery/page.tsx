@@ -65,7 +65,7 @@ export default function GalleryPage() {
       <HeroSection
         badge="Visual Campus Chronicle"
         title="School Life & Campus Gallery"
-        subtitle="Glimpses into everyday classroom discovery, cultural performances, science exhibitions, and athletic triumphs at Mary Matha Primary School."
+        subtitle="Glimpses into everyday classroom discovery, cultural programmes, sports, celebrations, and school life at Mary Matha English Medium School."
         breadcrumbs={[{ label: "Gallery" }]}
         actions={
           <div className="flex flex-wrap gap-3">

@@ -23,7 +23,7 @@ export default function HomePage() {
       {/* 6. School Introduction */}
       <SchoolIntro />
 
-      {/* 7. Why Choose Mary Matha Primary School? */}
+      {/* 7. Why Choose Mary Matha English Medium School? */}
       <WhyChooseUs />
 
       {/* 8. Academic Programs */}

@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://marymathaschool.edu.in";
+  const baseUrl = "https://marymathaems.edu.in";
   const currentDate = new Date();
 
   const routes = [

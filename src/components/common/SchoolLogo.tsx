@@ -25,7 +25,7 @@ export const SchoolLogo: React.FC<SchoolLogoProps> = ({
         "group flex items-center gap-3 transition-opacity focus:outline-none",
         className
       )}
-      aria-label="Mary Matha School, Ripponpet - Home"
+      aria-label="Mary Matha English Medium School, Ripponpet - Home"
     >
       {/* Emblem Crest */}
       <div
@@ -78,7 +78,7 @@ export const SchoolLogo: React.FC<SchoolLogoProps> = ({
               isLight ? "text-school-200" : "text-school-700"
             )}
           >
-            School
+            English Medium
           </span>
         </span>
         {showTagline && (
@@ -88,7 +88,7 @@ export const SchoolLogo: React.FC<SchoolLogoProps> = ({
               isLight ? "text-school-300" : "text-slate-500"
             )}
           >
-            Ripponpet, Shimoga • Est. 1999
+            Ripponpet, Shimoga • Light of Knowledge
           </span>
         )}
       </div>

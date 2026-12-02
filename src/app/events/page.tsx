@@ -55,9 +55,9 @@ export default function EventsPage() {
     <div className="bg-white">
       {/* Hero Section */}
       <HeroSection
-        badge="School Calendar & Activities"
-        title="Events & Academic Happenings"
-        subtitle="Explore upcoming sports meets, science exhibitions, parent-teacher consultations, and cultural festivals at Mary Matha Primary School."
+        badge="Activities & School Calendar"
+        title="Activities, Celebrations & School Events"
+        subtitle="Explore celebrations, sports, cultural programmes, educational picnics, and yoga at Mary Matha English Medium School, Ripponpet."
         breadcrumbs={[{ label: "Events" }]}
         actions={
           <div className="flex flex-wrap gap-3">

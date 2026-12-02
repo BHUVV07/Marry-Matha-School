@@ -51,7 +51,7 @@ export default function AdminDashboardPage() {
                 School Operations & Admin Center
               </h1>
               <p className="text-xs text-slate-300 mt-0.5">
-                Mary Matha Primary School Digital Ecosystem • Academic Year 2026–2027
+                Mary Matha English Medium School Digital Ecosystem • Academic Year 2026–2027
               </p>
             </div>
           </div>

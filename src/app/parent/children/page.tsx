@@ -17,7 +17,7 @@ export default function ParentChildrenPage() {
         <div>
           <h1 className="text-xl font-heading font-bold text-slate-900">Enrolled Wards & Children</h1>
           <p className="text-xs text-slate-500 mt-1">
-            Manage your registered children at Mary Matha Primary School. Select a child to view their academic dashboard.
+            Manage your registered children at Mary Matha English Medium School. Select a child to view their academic dashboard.
           </p>
         </div>
 

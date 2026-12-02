@@ -45,9 +45,9 @@ export const AdmissionProcessOverview: React.FC = () => {
     <section className="py-16 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          badge="Admissions 2025–2026"
+          badge="Admissions 2027–2028 (LKG to 5th Class)"
           title="Simple & Transparent Admission Process"
-          subtitle="A clear, respectful admissions pathway structured to assist parents at every stage of their child's educational journey."
+          subtitle="A clear, welcoming admissions pathway structured to assist parents at every stage of their child's educational journey."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">

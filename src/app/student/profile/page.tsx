@@ -15,7 +15,7 @@ export default function StudentProfilePage() {
         <div>
           <h1 className="text-xl font-heading font-bold text-slate-900">Student Profile & Biodata</h1>
           <p className="text-xs text-slate-500 mt-1">
-            Enrolled student academic registration details • Mary Matha Primary School
+            Enrolled student academic registration details • Mary Matha English Medium School
           </p>
         </div>
 

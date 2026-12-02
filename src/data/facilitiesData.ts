@@ -2,144 +2,144 @@ import { Facility } from "@/lib/types";
 
 export const facilitiesData: Facility[] = [
   {
-    id: "smart-classrooms",
-    title: "4 Core Academic Classrooms (15:1 Ratio)",
+    id: "classrooms",
+    title: "Child-Friendly Classrooms",
     category: "Academic Infrastructure",
     shortDesc:
-      "Well-ventilated, attentive learning classrooms maintaining an intimate 15:1 student-teacher ratio for personalized instruction.",
+      "Bright, well-ventilated classrooms designed to give individual attention to young learners from Pre-KG to Grade 3 and beyond.",
     fullDesc:
-      "Our 4 core academic classrooms provide an intimate, focused environment where no child is left behind. With an exceptional 15:1 student-to-teacher ratio, teachers give individualized attention to every learner, closely monitoring comprehension, handwriting, and foundational academic development.",
+      "Our classrooms provide a happy, safe, and inspiring space tailored for early and primary education. With natural daylight, child-appropriate furniture, and caring faculty — including a dedicated Communicative English Teacher — every student receives personal encouragement.",
     highlights: [
-      "Optimal 15:1 student-to-teacher ratio",
-      "Natural daylight and open cross-ventilation",
-      "Individual desk seating and personal teacher mentorship",
-      "Notice boards for student classwork and achievements",
+      "Well-ventilated, bright learning rooms",
+      "Individual attention to every young learner",
+      "Activity-based learning corners and visual charts",
+      "Safe, child-friendly seating and layout",
     ],
     icon: "LayoutGrid",
     imageUrl: "/images/school/classroom-teaching.jpg",
   },
   {
-    id: "assembly-sports-ground",
-    title: "Open Assembly Grounds & Sports Area",
+    id: "smart-room",
+    title: "Interactive Smart Room",
+    category: "Technology",
+    shortDesc:
+      "Audio-visual smart classroom supporting interactive lessons, English phonics, storytelling, and joyful visual comprehension.",
+    fullDesc:
+      "Our Smart Room brings lessons to life through multimedia presentations, interactive phonics animations, and curated educational videos that make complex concepts clear, engaging, and memorable for young minds.",
+    highlights: [
+      "Digital display and audio-visual teaching aids",
+      "Interactive phonics & communicative English sessions",
+      "Visual storytelling and animated concept modules",
+      "Guided teacher-led multimedia instruction",
+    ],
+    icon: "Monitor",
+    imageUrl:
+      "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    id: "playground",
+    title: "Open Playground & Morning Assembly Ground",
     category: "Sports & Athletics",
     shortDesc:
-      "Expansive outdoor courtyard surrounded by lush greenery, hosting daily morning assemblies, pledges, and sports.",
+      "Spacious outdoor playground surrounded by greenery for daily morning assemblies, sports, yoga, and joyful outdoor play.",
     fullDesc:
-      "Surrounded by natural shade and serene foliage at our Barve campus, the open ground is the heart of school community life. Every morning begins with united student prayers, pledges, national anthem, and physical exercises, followed by athletics and recreational games during break periods.",
+      "Physical vitality and joyful recreation are central to our campus life in Ripponpet. Students gather each morning on the open ground for prayer, pledges, and yoga, and enjoy organized games, athletics, and free play in a safe outdoor space.",
     highlights: [
-      "Daily morning assembly, student pledges, and drill exercises",
-      "Open play ground for volleyball, badminton, and team games",
-      "Lush natural green campus setting in Ripponpet",
-      "Annual sports day and cultural festival ground",
+      "Daily morning assembly, prayer, and student pledges",
+      "Outdoor sports, running games, and physical training",
+      "Guided yoga and wellness exercises",
+      "Safe, supervised campus playground environment",
     ],
     icon: "Trophy",
     imageUrl: "/images/school/morning-assembly.jpg",
   },
   {
-    id: "boarding-residence",
-    title: "Boarding & Residential Facilities",
-    category: "Student Well-being",
-    shortDesc:
-      "Safe, structured boarding accommodation offering disciplined daily routines, supervised study hours, and pastoral care.",
-    fullDesc:
-      "As a recognized co-educational Day & Boarding institution, Mary Matha School provides dedicated residential facilities for enrolled students. Supervised under the loving guidance of Sister Gracelin and dedicated resident staff, boarders enjoy a balanced routine of morning prayer, study, nutritious meals, and evening recreation.",
-    highlights: [
-      "Supervised residential accommodation under Sister Gracelin's care",
-      "Structured daily routine: morning study, classes & evening tutoring",
-      "Wholesome, hygienic meals served on schedule",
-      "Secure, safe campus perimeter with personal pastoral support",
-    ],
-    icon: "ShieldCheck",
-    imageUrl: "/images/school/campus-building.jpg",
-  },
-  {
-    id: "school-library",
-    title: "Resourceful School Library",
-    category: "Learning Resources",
-    shortDesc:
-      "A quiet reading sanctuary stocked with age-appropriate storybooks, encyclopedias, reference texts, and periodicals.",
-    fullDesc:
-      "The library serves as the intellectual hub of the school. Students are encouraged to develop a lifelong reading habit through weekly library sessions, storytelling hours for younger grades, and research guidance for middle and high school projects.",
-    highlights: [
-      "Fiction, non-fiction & regional language collections",
-      "Junior reader section with illustrated storybooks",
-      "Reference materials for academic subjects",
-      "Quiet independent study tables and reading corners",
-    ],
-    icon: "BookOpen",
-    imageUrl:
-      "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80",
-  },
-  {
-    id: "science-labs",
-    title: "Science & Discovery Laboratories",
+    id: "science-lab",
+    title: "Science Discovery Lab",
     category: "Practical Learning",
     shortDesc:
-      "Hands-on scientific exploration stations equipped with safety-certified apparatus for experiential STEM learning.",
+      "Hands-on science models, demonstration kits, and observation tools encouraging curiosity and scientific inquiry.",
     fullDesc:
-      "Theory translates into deep conceptual understanding when students observe phenomena firsthand. Our science facilities provide students with supervised access to microscopes, glassware, models, and measuring instruments under strict lab safety standards.",
+      "Curiosity begins with observation and experimentation. Our Science Lab introduces primary learners to nature specimens, simple physics mechanisms, optical tools, and safe teacher-guided science activities.",
     highlights: [
-      "Dedicated workstations for physics, chemistry & biology demos",
-      "Safety eyewash stations and fire-prevention equipment",
-      "High-precision optical microscopes and specimen collections",
-      "Teacher-supervised experimentation protocols",
+      "Age-appropriate science kits and demonstration models",
+      "Hands-on observation and nature exploration",
+      "Teacher-supervised safe practical demonstrations",
+      "Encourages critical thinking and curiosity",
     ],
     icon: "FlaskConical",
     imageUrl:
       "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
   },
   {
+    id: "maths-lab",
+    title: "Mathematics Activity Lab",
+    category: "Practical Learning",
+    shortDesc:
+      "Tactile geometry models, abacus kits, number puzzles, and manipulatives making mathematics joyful and intuitive.",
+    fullDesc:
+      "Mathematics becomes exciting when children touch, build, and visualize numbers. Our Maths Lab equips students with place-value blocks, geometric solids, fraction kits, and logic puzzles for strong foundational numeracy.",
+    highlights: [
+      "Hands-on abacus, number rods, and geometry kits",
+      "Activity-based arithmetic and pattern recognition",
+      "Builds logical confidence without rote stress",
+      "Supports Karnataka State curriculum math concepts",
+    ],
+    icon: "LayoutGrid",
+    imageUrl:
+      "https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
     id: "computer-lab",
-    title: "Computer & Digital Learning Lab",
+    title: "Computer Learning Lab",
     category: "Technology",
     shortDesc:
-      "High-speed networked computing systems designed to teach foundational coding, digital ethics, and software proficiency.",
+      "Student-friendly computer workstations introducing digital literacy, keyboard skills, and foundational computing.",
     fullDesc:
-      "Equipping young minds for tomorrow requires digital fluency. The computer lab provides 1:1 computer access during scheduled sessions, filtered internet connectivity for academic research, and interactive typing and programming modules tailored by grade level.",
+      "Introducing children to technology early builds confidence for the future. Our Computer Lab provides guided practical sessions covering mouse and keyboard mastery, creative drawing tools, and basic digital awareness.",
     highlights: [
-      "Individual workstation access per student during practicals",
-      "Safe, restricted educational internet connectivity",
-      "Programming, productivity tools & digital art applications",
-      "Trained computer educators guiding every batch",
+      "Dedicated student computer workstations",
+      "Foundational digital literacy and typing practice",
+      "Guided educational software and creative activities",
+      "Supervised, age-safe computing environment",
     ],
     icon: "Monitor",
     imageUrl:
       "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "arts-cultural-hall",
-    title: "Activity & Cultural Assembly Hall",
-    category: "Creative Arts",
+    id: "media-room-library",
+    title: "Media Room & Learning Resources",
+    category: "Learning Resources",
     shortDesc:
-      "A multipurpose hall for morning assemblies, inter-school cultural contests, music rehearsals, and public speaking.",
+      "Curated media room, illustrated storybooks, and learning resources supporting Communicative English and reading habits.",
     fullDesc:
-      "Every child possesses a spark of creativity waiting to be nurtured. Our activity hall provides a platform where students present speeches, stage theatrical plays, practice vocal music, and celebrate annual school festivals before their peers and teachers.",
+      "Our Media Room and Learning Resource Centre enrich classroom instruction with audio-visual storytelling, spoken English practice tools, encyclopedias, and colorful picture books designed to nurture reading habits.",
     highlights: [
-      "Stage with balanced acoustic and lighting systems",
-      "Seating capacity for grade-level assemblies and events",
-      "Rehearsal space for drama, debate, and music clubs",
-      "Exhibition area for student science and art projects",
+      "Media presentation setup for audio-visual learning",
+      "Illustrated English storybooks and reading corners",
+      "Listening and speaking aids for Communicative English",
+      "Reference charts, flashcards, and educational kits",
     ],
-    icon: "Music",
+    icon: "BookOpen",
     imageUrl:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "safety-health-transport",
-    title: "Campus Safety, First Aid & Transport",
+    id: "campus-safety",
+    title: "Safe Campus & Pastoral Care",
     category: "Student Well-being",
     shortDesc:
-      "24/7 CCTV surveillance, boundary-controlled campus access, infirmary first-aid care, and supervised bus routes.",
+      "Caring supervision under S.A.B.S. Sisters, clean drinking water, cultural event spaces, and child-friendly campus safety.",
     fullDesc:
-      "Parental peace of mind is our paramount concern. The school operates under rigorous child protection protocols, secure visitor checkpoints, emergency health care supplies, and well-managed transport vehicles driven by verified drivers and conductors.",
+      "Parents trust us with their children's most formative years. Under the attentive presence of our S.A.B.S. Sisters, teachers, Office Assistant, and non-teaching staff, the campus maintains warmth, cleanliness, safe boundaries, and holistic care.",
     highlights: [
-      "CCTV coverage across corridors, gates, and school grounds",
-      "First-aid medical room with basic diagnostic essentials",
-      "Clean, filtered drinking water filtration stations (RO systems)",
-      "Dedicated school bus routes with lady attendants (subject to confirmation)",
+      "Attentive campus supervision by S.A.B.S. management & staff",
+      "Hygienic washrooms and clean drinking water",
+      "Dedicated space for cultural programmes & celebrations",
+      "First-aid readiness and welcoming parent support desk",
     ],
     icon: "ShieldCheck",
-    imageUrl:
-      "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80",
+    imageUrl: "/images/school/campus-building.jpg",
   },
 ];

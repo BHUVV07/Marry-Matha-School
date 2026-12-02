@@ -13,34 +13,34 @@ import { SectionHeading } from "@/components/common/SectionHeading";
 
 const activities = [
   {
+    icon: Flame,
+    title: "Celebrations & Festive Gatherings",
+    description: "Joyful observance of national festivals, Annual Day, Children's Day, and cultural occasions building unity and respect.",
+  },
+  {
     icon: Trophy,
-    title: "Inter-House Sports & Athletics",
-    description: "Track competitions, football, badminton, and annual sports days cultivating teamwork.",
+    title: "Sports & Playground Games",
+    description: "Outdoor playground games, athletics, and team sports promoting physical fitness, sportsmanship, and teamwork.",
   },
   {
     icon: Mic,
-    title: "Elocution, Debate & Choral Music",
-    description: "Morning assemblies, speech competitions, and choir performances building poise.",
-  },
-  {
-    icon: Palette,
-    title: "Visual Arts & Creative Craft",
-    description: "Sketching, watercolor painting, clay sculpture, and campus exhibition displays.",
-  },
-  {
-    icon: Laptop,
-    title: "Introductory Coding & STEM",
-    description: "Algorithmic thinking games, robotics basics, and supervised computer discovery.",
+    title: "Cultural Programmes & School Events",
+    description: "Music, dance, drama, stage recitations, and communicative English presentations helping every child shine.",
   },
   {
     icon: TreePine,
-    title: "Eco Club & Nature Awareness",
-    description: "Campus tree planting, waste segregation, and conservation awareness drives.",
+    title: "Educational Picnics & Field Visits",
+    description: "Guided school picnics and nature outings encouraging curiosity, friendship, and experiential learning outdoors.",
   },
   {
-    icon: Flame,
-    title: "Leadership & House System",
-    description: "Student council representation, house captains, and peer assistance initiatives.",
+    icon: Palette,
+    title: "Yoga & Mindful Wellness",
+    description: "Regular guided yoga and breathing sessions cultivating posture, concentration, emotional balance, and inner calm.",
+  },
+  {
+    icon: Laptop,
+    title: "Smart Room & Lab Discovery",
+    description: "Hands-on exploration in our Smart Room, Science Lab, Maths Lab, Computer Lab, and Media Room.",
   },
 ];
 
@@ -50,8 +50,8 @@ export const ActivitiesPreview: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Co-Curricular Life"
-          title="Activities, Arts & Student Leadership"
-          subtitle="Education transcends textbooks. Our vibrant spectrum of co-curricular clubs nurtures talent, builds self-assurance, and promotes athletic vitality."
+          title="Activities, Celebrations, Sports & Yoga"
+          subtitle="Education transcends textbooks. Through celebrations, sports, cultural programmes, picnics, and yoga, we promote holistic personality development."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

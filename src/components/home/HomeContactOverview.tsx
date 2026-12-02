@@ -54,7 +54,7 @@ export const HomeContactOverview: React.FC = () => {
                       {schoolConfig.contact.address.fullText}
                     </p>
                     <span className="text-[11px] text-school-700 bg-school-50 px-2 py-0.5 rounded mt-1.5 inline-block font-medium">
-                      Barve, Ripponpet • Shimoga
+                      Ripponpet, Hosanagara • Pin: 577426
                     </span>
                   </div>
                 </div>
@@ -153,12 +153,12 @@ export const HomeContactOverview: React.FC = () => {
                 <div className="flex items-center justify-between text-xs text-school-200">
                   <span className="font-semibold flex items-center gap-1.5">
                     <MapPin className="w-3.5 h-3.5 text-amber-400" />
-                    Barve, Ripponpet Campus
+                    Ripponpet, Hosanagara Taluk
                   </span>
-                  <span className="text-[11px] text-amber-300">Thirthahalli Road</span>
+                  <span className="text-[11px] text-amber-300">S.A.B.S. Management</span>
                 </div>
                 <p className="text-xs text-slate-300">
-                  Shimoga - 577426, Karnataka (School Code: 29150224207)
+                  Shimoga - 577426, Karnataka • Call: +91 81472 62014
                 </p>
                 <a
                   href={`https://www.google.com/maps/search/?api=1&query=${schoolConfig.contact.address.mapQuery}`}

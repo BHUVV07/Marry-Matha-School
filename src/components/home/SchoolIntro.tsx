@@ -11,8 +11,8 @@ export const SchoolIntro: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Welcome to Our School"
-          title="An Educational Sanctuary Built on Values and Purpose"
-          subtitle="Dedicated to preparing students not merely for examinations, but for a life of purpose, compassion, and meaningful contribution."
+          title="Light of Knowledge — Rooted in Values & Care"
+          subtitle="Dedicated to creating a happy, safe, caring, and inspiring learning environment where every child develops academically, socially, morally, and spiritually."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -21,7 +21,7 @@ export const SchoolIntro: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden shadow-card aspect-[4/3] sm:aspect-[1/1]">
               <Image
                 src="/images/school/classroom-teaching.jpg"
-                alt="Teacher guiding students at Mary Matha School, Ripponpet"
+                alt="Teacher guiding students at Mary Matha English Medium School, Ripponpet"
                 fill
                 className="object-cover"
               />
@@ -29,7 +29,7 @@ export const SchoolIntro: React.FC = () => {
             <div className="mt-4 p-4 rounded-xl bg-school-50 border border-school-100 text-xs text-school-800 flex items-center gap-3">
               <ShieldCheck className="w-5 h-5 text-school-600 shrink-0" />
               <span>
-                Karnataka State Board recognized (UDISE: {schoolConfig.schoolCode}) • Personalized attention with 15:1 student-teacher ratio.
+                Managed by Sisters of Adoration of the Blessed Sacrament (S.A.B.S.) • Karnataka State Government Curriculum.
               </span>
             </div>
           </div>
@@ -38,10 +38,10 @@ export const SchoolIntro: React.FC = () => {
           <div className="lg:col-span-7 space-y-6">
             <div className="space-y-4 text-slate-600 leading-relaxed text-base">
               <p>
-                At <strong>{schoolConfig.name}</strong>, education is envisioned as an inspiring partnership between dedicated teachers, curious young learners, and supportive families. From foundational pre-primary years to secondary education, we cultivate cognitive capability alongside moral integrity.
+                Established on <strong>2nd June 2023</strong> under the loving leadership of the <strong>Sisters of Adoration of the Blessed Sacrament (S.A.B.S.)</strong>, <strong>{schoolConfig.name}</strong> began its journey with 14 students, 3 teaching staff members, and 1 non-teaching staff member.
               </p>
               <p>
-                Our curriculum fosters critical questioning, foundational numeracy and language literacy, hands-on scientific discovery, and active athletic participation within a supportive and respectful campus environment.
+                With God&apos;s blessings and the dedicated service of our management and faculty, our school has steadily grown to <strong>110 students</strong> from Pre-KG to Grade 3, supported by <strong>7 teaching staff, 1 Communicative English Teacher, 1 Office Assistant, and 1 non-teaching staff member</strong> — inspiring young minds under our motto: <em>&ldquo;Light of Knowledge.&rdquo;</em>
               </p>
             </div>
 

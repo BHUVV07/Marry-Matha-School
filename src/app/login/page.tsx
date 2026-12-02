@@ -199,7 +199,7 @@ export default function LoginPage() {
             </div>
             <div>
               <span className="font-heading font-bold text-sm text-slate-900">
-                Mary Matha Primary School
+                Mary Matha English Medium School
               </span>
               <span className="hidden sm:inline text-xs text-slate-500 ml-2">
                 • Digital Ecosystem ERP

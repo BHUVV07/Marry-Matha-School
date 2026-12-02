@@ -15,7 +15,7 @@ export default function TeacherProfilePage() {
         <div>
           <h1 className="text-xl font-heading font-bold text-slate-900">Faculty Credentials & Profile</h1>
           <p className="text-xs text-slate-500 mt-1">
-            Institutional faculty record and subject allocations • Mary Matha Primary School
+            Institutional faculty record and subject allocations • Mary Matha English Medium School
           </p>
         </div>
 

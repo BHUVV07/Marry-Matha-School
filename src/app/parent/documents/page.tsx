@@ -43,7 +43,7 @@ const docs = [
     category: "Logistics",
     size: "890 KB",
     format: "PDF",
-    description: "Detailed bus stops, driver contact directory, and GPS tracking helpline numbers for Wardha Road routes.",
+    description: "Detailed bus stops, driver contact directory, and helpline numbers for Ripponpet & Hosanagara routes.",
   },
 ];
 
@@ -58,7 +58,7 @@ export default function ParentDocumentsPage() {
         <div>
           <h1 className="text-xl font-heading font-bold text-slate-900">Institutional Documents & Downloads</h1>
           <p className="text-xs text-slate-500 mt-1">
-            Official forms, policy handbooks, and academic schedules from Mary Matha Primary School
+            Official forms, policy handbooks, and academic schedules from Mary Matha English Medium School
           </p>
         </div>
 

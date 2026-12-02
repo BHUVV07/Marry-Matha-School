@@ -12,44 +12,44 @@ import { SectionHeading } from "@/components/common/SectionHeading";
 const reasons = [
   {
     icon: Brain,
-    title: "Strong Conceptual Foundation",
+    title: "Quality English-Medium Education",
     description:
-      "Learning emphasizes inquiry and reasoning over rote repetition. Students learn to grasp foundational concepts in mathematics, sciences, and languages with clarity.",
+      "Following the Karnataka State Government curriculum with dedicated Communicative English instruction, encouraging curiosity, creativity, and critical thinking.",
     tag: "Academics",
   },
   {
     icon: HeartHandshake,
-    title: "Value-Oriented Moral Education",
+    title: "Strong Moral, Ethical & Spiritual Values",
     description:
-      "Academic competence is paired with moral clarity. We actively cultivate truthfulness, social responsibility, empathy, and integrity through daily interactions.",
+      "Guided by the Sisters of Adoration of the Blessed Sacrament (S.A.B.S.), we nurture discipline, respect for others, compassion, and responsibility.",
     tag: "Ethos",
   },
   {
     icon: Users2,
-    title: "15:1 Student-Teacher Ratio",
+    title: "Individual Attention & Caring Teachers",
     description:
-      "Small classroom cohorts guarantee individualized attention. Our faculty observe each student's learning pace, providing personalized academic support and mentorship.",
-    tag: "Faculty",
+      "Our caring and dedicated team of teachers nurtures every child's unique talents across Pre-KG to Grade 3, ensuring confident foundational growth.",
+    tag: "Mentorship",
   },
   {
     icon: Palette,
-    title: "Balanced Co-Curricular Expression",
+    title: "Activity-Based & Joyful Learning",
     description:
-      "Equal emphasis on cultural arts, elocution, choral music, drama, and sports, allowing every child to discover their distinctive individual strengths.",
+      "Smart room classes, Science, Maths & Computer labs, Yoga, Celebrations, Picnics, and Cultural Programmes promote all-round personality development.",
     tag: "Holistic",
   },
   {
     icon: ShieldCheck,
-    title: "Safe, Well-Ordered Campus Environment",
+    title: "Safe & Child-Friendly Environment",
     description:
-      "Strict safety protocols, CCTV monitoring, hygienic water sanitation, and caring supervision ensure a secure haven where children thrive peacefully.",
+      "A happy, safe, caring, and welcoming campus in Ripponpet where young learners thrive physically, intellectually, emotionally, and spiritually.",
     tag: "Safety",
   },
   {
     icon: Sparkles,
-    title: "Transparent Parent Partnership",
+    title: "Strong Parent-Teacher Partnership",
     description:
-      "Open, regular communication with parents regarding academic progress, emotional development, and school initiatives via meetings and the digital ecosystem.",
+      "Building meaningful collaboration between parents, teachers, and school leadership to support every child's lifelong love for learning.",
     tag: "Community",
   },
 ];
@@ -60,8 +60,8 @@ export const WhyChooseUs: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           badge="Distinction in Education"
-          title="Why Choose Mary Matha School, Ripponpet?"
-          subtitle="Established in 1999 under the Karnataka State Board (UDISE: 29150224207) • Co-ed English medium schooling with an individual-centric 15:1 student-teacher ratio."
+          title="Why Choose Mary Matha English Medium School?"
+          subtitle="Established on 2nd June 2023 • Motto: Light of Knowledge • Managed by S.A.B.S. Sisters • Ripponpet, Hosanagara Taluk, Shimoga."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">

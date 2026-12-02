@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://marymathaschool.edu.in/sitemap.xml",
+    sitemap: "https://marymathaems.edu.in/sitemap.xml",
   };
 }
 

@@ -174,10 +174,11 @@ export default function ContactPage() {
                     <Shield className="w-3.5 h-3.5 text-school-600" />
                     <span>Institutional Registry Details</span>
                   </div>
-                  <p className="text-slate-600 text-[11px]">
-                    <strong>Head of Institution:</strong> Sister Gracelin<br />
-                    <strong>School / UDISE Code:</strong> 29150224207<br />
-                    <strong>Affiliation:</strong> Karnataka State Board (KSEAB) • Co-ed Day & Boarding
+                  <p className="text-slate-600 text-[11px] leading-relaxed">
+                    <strong>Management:</strong> Sisters of Adoration of the Blessed Sacrament (S.A.B.S.)<br />
+                    <strong>Headmistress:</strong> Sr. Jubit Kollakombil<br />
+                    <strong>Manager:</strong> Sr. Mercy Thadathikkunnel • <strong>Mother Superior:</strong> Sr. Mareena Njarakattil<br />
+                    <strong>Curriculum:</strong> Karnataka State Government (English Medium)
                   </p>
                 </div>
               </div>
@@ -203,29 +204,26 @@ export default function ContactPage() {
                     <span className="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">
                       Phone Line
                     </span>
-                    <p className="font-semibold text-slate-800">
+                    <a
+                      href={`tel:${schoolConfig.contact.phone.replace(/\s+/g, "")}`}
+                      className="font-semibold text-school-700 hover:text-school-900 block"
+                    >
                       {schoolConfig.contact.displayPhone}
-                    </p>
+                    </a>
                     <span className="text-[11px] text-slate-400">
-                      Active during office hours (Mon–Fri)
+                      Admissions & Office Enquiries (Mon–Sat)
                     </span>
                   </div>
 
                   <div className="pt-2 border-t border-slate-100">
                     <span className="text-[10px] uppercase font-bold text-slate-400 block mb-0.5">
-                      Email Addresses
+                      Official Email Address
                     </span>
                     <a
                       href={`mailto:${schoolConfig.contact.email}`}
                       className="font-semibold text-school-700 hover:text-school-900 block break-all"
                     >
                       {schoolConfig.contact.email}
-                    </a>
-                    <a
-                      href={`mailto:${schoolConfig.contact.admissionsEmail}`}
-                      className="text-xs text-slate-600 hover:text-school-700 block break-all mt-0.5"
-                    >
-                      {schoolConfig.contact.admissionsEmail} (Admissions Desk)
                     </a>
                   </div>
                 </div>
@@ -292,7 +290,7 @@ export default function ContactPage() {
 
                 {schoolConfig.contact.whatsApp.enabled ? (
                   <a
-                    href={`https://wa.me/?text=${encodeURIComponent(
+                    href={`https://wa.me/${schoolConfig.contact.whatsApp.phoneNumberPlaceholder}?text=${encodeURIComponent(
                       schoolConfig.contact.whatsApp.defaultMessage
                     )}`}
                     target="_blank"
@@ -513,7 +511,7 @@ export default function ContactPage() {
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2 text-school-800 font-bold text-sm">
                     <MapPin className="w-4 h-4 text-school-600" />
-                    <span>Campus Geographical Locator — Barve, Ripponpet</span>
+                    <span>Campus Geographical Locator — Ripponpet, Hosanagara</span>
                   </div>
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${schoolConfig.contact.address.mapQuery}`}
@@ -528,17 +526,17 @@ export default function ContactPage() {
 
                 <div className="relative rounded-2xl overflow-hidden border border-slate-300 shadow-inner bg-slate-100">
                   <iframe
-                    src="https://maps.google.com/maps?q=Mary+Matha+School+Barve+Ripponpet+Shimoga&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    src="https://maps.google.com/maps?q=Mary+Matha+English+Medium+School+Ripponpet+Hosanagara+Shimoga+577426&t=&z=14&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="300"
                     className="border-0 w-full h-[300px]"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Mary Matha School Location Map"
+                    title="Mary Matha English Medium School Location Map"
                   />
                 </div>
                 <p className="text-[11px] text-slate-500 text-center">
-                  Located at Barve along Thirthahalli Road, Ripponpet, Shimoga District, Karnataka 577426.
+                  Mary Matha English Medium School, Ripponpet, Hosanagara Taluk, Shimoga District, Karnataka - 577426.
                 </p>
               </div>
             </div>

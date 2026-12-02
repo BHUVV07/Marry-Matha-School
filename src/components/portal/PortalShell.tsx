@@ -331,7 +331,7 @@ export const PortalShell: React.FC<{
                 <div className="hidden sm:block">
                   <div className="flex items-center gap-2">
                     <span className="font-heading font-bold text-sm text-slate-900 leading-tight">
-                      Mary Matha Primary School
+                      Mary Matha English Medium School
                     </span>
                     <span className={cn("text-[10px] font-semibold px-2 py-0.5 rounded-full border", config.color)}>
                       {config.title}

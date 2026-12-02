@@ -29,7 +29,7 @@ export const HomeHero: React.FC = () => {
             {/* Status Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase bg-white/10 text-school-100 border border-white/20 backdrop-blur-md">
               <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-              <span>Est. 1999 • UDISE: {schoolConfig.schoolCode} • Karnataka State Board</span>
+              <span>Est. 2nd June 2023 • Motto: Light of Knowledge • S.A.B.S. Management</span>
             </div>
 
             {/* Main Headline */}
@@ -43,22 +43,22 @@ export const HomeHero: React.FC = () => {
 
             {/* Subheading */}
             <p className="text-base sm:text-lg text-school-100/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              Welcome to <strong>{schoolConfig.name}</strong>, Barve, Ripponpet (Shimoga, Karnataka). Established in 1999, we provide high-quality English-medium State Board education with an exceptional <strong>15:1 student-teacher ratio</strong>, fostering academic mastery, discipline, and moral values.
+              Welcome to <strong>{schoolConfig.name}</strong>, Ripponpet, Hosanagara Taluk, Shimoga, Karnataka. Managed by the Sisters of Adoration of the Blessed Sacrament (S.A.B.S.), we provide quality English-medium education following the Karnataka State Government curriculum.
             </p>
 
             {/* Bullet Highlights */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs sm:text-sm text-school-100">
               <div className="flex items-center justify-center lg:justify-start gap-2">
                 <CheckCircle className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>15:1 Student-Teacher Ratio</span>
+                <span>Pre-KG to Grade 3 (LKG–5th in 2027–28)</span>
               </div>
               <div className="flex items-center justify-center lg:justify-start gap-2">
                 <CheckCircle className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>Karnataka State Board</span>
+                <span>Karnataka State Curriculum</span>
               </div>
               <div className="flex items-center justify-center lg:justify-start gap-2">
                 <CheckCircle className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>Co-educational English Medium</span>
+                <span>110 Students • Caring Faculty</span>
               </div>
             </div>
 
@@ -95,7 +95,7 @@ export const HomeHero: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20 aspect-[4/3] sm:aspect-[5/4]">
                 <Image
                   src="/images/school/campus-building.jpg"
-                  alt="Mary Matha School Campus Building, Ripponpet"
+                  alt="Mary Matha English Medium School Campus Building, Ripponpet"
                   fill
                   priority
                   className="object-cover"
@@ -103,38 +103,38 @@ export const HomeHero: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-school-950/85 via-transparent to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4 text-white">
                   <p className="text-xs font-semibold text-amber-300 uppercase tracking-wider">
-                    Mary Matha School Campus • Barve, Ripponpet
+                    Mary Matha English Medium School • Ripponpet
                   </p>
                   <p className="text-xs sm:text-sm font-medium text-slate-100">
-                    School building & assembly grounds • Shimoga District, Karnataka
+                    Hosanagara Taluk, Shimoga - 577426, Karnataka
                   </p>
                 </div>
               </div>
 
-              {/* Floating Badge 1: Established 1999 */}
+              {/* Floating Badge 1: Established 2023 */}
               <div className="absolute -top-4 -left-4 sm:-left-6 bg-white text-slate-800 p-3 sm:p-4 rounded-xl shadow-xl border border-slate-100 flex items-center gap-3 max-w-[220px]">
                 <div className="p-2.5 rounded-lg bg-school-50 text-school-700 shrink-0">
                   <Calendar className="w-5 h-5 text-school-600" />
                 </div>
                 <div>
                   <p className="text-[11px] font-bold text-school-800 uppercase tracking-wide">
-                    Established 1999
+                    Established 2023
                   </p>
-                  <p className="text-xs text-slate-600">27+ Years of Service</p>
+                  <p className="text-xs text-slate-600">Grown from 14 to 110 Students</p>
                 </div>
               </div>
 
-              {/* Floating Badge 2: 15:1 Student Teacher Ratio */}
+              {/* Floating Badge 2: Motto */}
               <div className="absolute -bottom-5 -right-4 sm:-right-6 bg-white text-slate-800 p-3 sm:p-4 rounded-xl shadow-xl border border-slate-100 flex items-center gap-3 max-w-[220px]">
                 <div className="p-2.5 rounded-lg bg-amber-50 text-amber-600 shrink-0">
-                  <Users className="w-5 h-5 text-amber-600" />
+                  <Sparkles className="w-5 h-5 text-amber-600" />
                 </div>
                 <div>
                   <p className="text-[11px] font-bold text-slate-900">
-                    15:1 Student Ratio
+                    Light of Knowledge
                   </p>
                   <p className="text-xs text-slate-500">
-                    Personalized Guidance
+                    Managed by S.A.B.S. Sisters
                   </p>
                 </div>
               </div>

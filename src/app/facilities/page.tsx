@@ -38,11 +38,10 @@ const facilityIcons: Record<string, React.ReactNode> = {
 const categories = [
   "All Facilities",
   "Academic Infrastructure",
-  "Learning Resources",
-  "Practical Learning",
   "Technology",
+  "Practical Learning",
   "Sports & Athletics",
-  "Creative Arts",
+  "Learning Resources",
   "Student Well-being",
 ];
 
@@ -97,7 +96,7 @@ export default function FacilitiesPage() {
             <ShieldCheck className="w-4 h-4 text-school-600 shrink-0 mt-0.5" />
             <p>
               <strong>Campus Facility Overview: </strong>
-              Mary Matha School campus at Barve, Ripponpet features 4 core academic classrooms with a personalized 15:1 student-teacher ratio, expansive tree-shaded assembly and sports grounds, supervised boarding facilities under Sister Gracelin&apos;s administration, and foundational library and science practical learning spaces.
+              Mary Matha English Medium School in Ripponpet, Hosanagara Taluk, Shimoga features child-friendly classrooms, an interactive Smart Room, open playground, Science Lab, Maths Lab, Computer Lab, Media Room, and rich learning resources managed under the care of the S.A.B.S. Sisters.
             </p>
           </div>
         </div>

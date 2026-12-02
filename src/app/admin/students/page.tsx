@@ -46,7 +46,7 @@ export default function AdminStudentsPage() {
     setParentName("");
     setParentPhone("+91 98221 ");
     setParentEmail("");
-    setAddress("Civil Lines, Nagpur");
+    setAddress("Ripponpet, Hosanagara, Shimoga");
     setShowAddModal(true);
   };
 
@@ -129,7 +129,7 @@ export default function AdminStudentsPage() {
           <div>
             <h1 className="text-xl font-heading font-bold text-slate-900">Student Directory & Registry</h1>
             <p className="text-xs text-slate-500 mt-1">
-              Enroll, update, and manage official student admissions at Mary Matha Primary School
+              Enroll, update, and manage official student admissions at Mary Matha English Medium School
             </p>
           </div>
 
