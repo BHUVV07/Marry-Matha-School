@@ -170,12 +170,12 @@ export const Navbar: React.FC = () => {
       <div
         className={cn(
           "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 transition-all duration-200",
-          isScrolled ? "py-3 shadow-sm border-b border-slate-100" : "py-4"
+          isScrolled ? "py-2 shadow-sm border-b border-slate-100" : "py-2.5"
         )}
       >
         <div className="flex items-center justify-between gap-4">
-          {/* Logo */}
-          <SchoolLogo />
+          {/* Official School Logo */}
+          <SchoolLogo logoOnly />
 
           {/* Desktop Navigation Links */}
           <nav
@@ -210,20 +210,20 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Desktop CTAs */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden sm:flex items-center gap-3 shrink-0">
             <Link
               href="/login"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl font-semibold text-sm text-school-800 bg-school-50 hover:bg-school-100 border border-school-200 transition-all duration-200"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl font-semibold text-sm text-school-800 bg-school-50 hover:bg-school-100 border border-school-200 transition-all duration-200 whitespace-nowrap"
             >
-              <Shield className="w-4 h-4 text-school-600" />
+              <Shield className="w-4 h-4 text-school-600 shrink-0" />
               <span>Portal Sign In</span>
             </Link>
             <Link
               href="/admissions"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm text-white bg-school-700 hover:bg-school-800 shadow-soft transition-all duration-200 hover:shadow-card hover:-translate-y-0.5 focus:ring-2 focus:ring-school-600"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm text-white bg-school-700 hover:bg-school-800 shadow-soft transition-all duration-200 hover:shadow-card hover:-translate-y-0.5 focus:ring-2 focus:ring-school-600 whitespace-nowrap"
             >
               <span>Admissions Enquiry</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
           </div>
 

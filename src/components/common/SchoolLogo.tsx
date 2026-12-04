@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { BookOpen, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -7,6 +8,7 @@ interface SchoolLogoProps {
   variant?: "light" | "dark";
   size?: "sm" | "md" | "lg";
   showTagline?: boolean;
+  logoOnly?: boolean;
   className?: string;
 }
 
@@ -14,9 +16,42 @@ export const SchoolLogo: React.FC<SchoolLogoProps> = ({
   variant = "dark",
   size = "md",
   showTagline = true,
+  logoOnly = false,
   className,
 }) => {
   const isLight = variant === "light";
+
+  if (logoOnly) {
+    return (
+      <Link
+        href="/"
+        className={cn(
+          "group inline-flex items-center shrink-0 transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-school-600 rounded-full",
+          className
+        )}
+        aria-label="Mary Matha English Medium School, Ripponpet - Home"
+      >
+        <div
+          className={cn(
+            "relative overflow-hidden rounded-full bg-white shrink-0 transition-transform duration-300 group-hover:scale-105",
+            size === "sm" && "w-12 h-12",
+            size === "md" && "w-14 h-14 sm:w-16 sm:h-16",
+            size === "lg" && "w-20 h-20"
+          )}
+        >
+          <Image
+            src="/images/school/school-logo.jpg"
+            alt="Mary Matha English Medium School, Ripponpet — Official Logo"
+            fill
+            sizes="(max-width: 640px) 56px, 64px"
+            priority
+            unoptimized
+            className="object-cover"
+          />
+        </div>
+      </Link>
+    );
+  }
 
   return (
     <Link
