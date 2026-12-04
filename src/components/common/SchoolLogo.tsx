@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { BookOpen, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface SchoolLogoProps {
@@ -62,36 +61,22 @@ export const SchoolLogo: React.FC<SchoolLogoProps> = ({
       )}
       aria-label="Mary Matha English Medium School, Ripponpet - Home"
     >
-      {/* Emblem Crest */}
+      {/* Official School Emblem Crest */}
       <div
         className={cn(
-          "relative flex items-center justify-center rounded-xl shadow-sm transition-transform duration-300 group-hover:scale-105",
+          "relative overflow-hidden rounded-full bg-white shrink-0 shadow-sm transition-transform duration-300 group-hover:scale-105",
           size === "sm" && "w-10 h-10",
           size === "md" && "w-12 h-12",
-          size === "lg" && "w-16 h-16",
-          isLight
-            ? "bg-white text-school-900 border border-school-100"
-            : "bg-school-900 text-white border border-school-700/50"
+          size === "lg" && "w-16 h-16"
         )}
       >
-        {/* Subtle inner ring */}
-        <div className="absolute inset-0.5 rounded-[10px] border border-amber-400/40 pointer-events-none" />
-        
-        <BookOpen
-          className={cn(
-            size === "sm" && "w-5 h-5",
-            size === "md" && "w-6 h-6",
-            size === "lg" && "w-8 h-8",
-            isLight ? "text-school-800" : "text-amber-400"
-          )}
-        />
-        <Sparkles
-          className={cn(
-            "absolute top-1 right-1 text-amber-500",
-            size === "sm" && "w-2.5 h-2.5",
-            size === "md" && "w-3 h-3",
-            size === "lg" && "w-4 h-4"
-          )}
+        <Image
+          src="/images/school/school-logo.jpg"
+          alt="Mary Matha English Medium School, Ripponpet — Official Logo"
+          fill
+          sizes="64px"
+          unoptimized
+          className="object-cover"
         />
       </div>
 
