@@ -61,7 +61,6 @@ export const WhyChooseUs: React.FC = () => {
         <SectionHeading
           badge="Distinction in Education"
           title="Why Choose Mary Matha English Medium School?"
-          subtitle="Established on 2nd June 2023 • Motto: Light of Knowledge • Managed by S.A.B.S. Sisters • Ripponpet, Hosanagara Taluk, Shimoga."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
