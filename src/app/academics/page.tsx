@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { HeroSection } from "@/components/common/HeroSection";
 import { SectionHeading } from "@/components/common/SectionHeading";
+import { BirdJourneyProgression } from "@/components/academics/BirdJourneyProgression";
 import { schoolConfig } from "@/config/schoolInfo";
 
 export const metadata: Metadata = {
@@ -156,61 +157,8 @@ export default function AcademicsPage() {
         </div>
       </section>
 
-      {/* Classes Offered (Configurable Grade Wings) */}
-      <section id="classes" className="py-16 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            badge="Academic Divisions"
-            title="Classes & Academic Wings"
-            subtitle="Carefully structured educational tiers tailored to the developmental stages of childhood and adolescence."
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {schoolConfig.admissions.classesOffered.map((wing, index) => (
-              <div
-                key={wing.id}
-                className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-soft hover:shadow-card hover:border-school-300 transition-all duration-200 flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-bold text-school-600 bg-school-50 px-3 py-1 rounded-full border border-school-100">
-                      Tier {index + 1}
-                    </span>
-                    <span className="text-[11px] font-semibold text-slate-500">
-                      {wing.ageCriteria}
-                    </span>
-                  </div>
-
-                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-school-800 transition-colors">
-                    {wing.name}
-                  </h3>
-                  <p className="text-xs font-bold text-amber-700 mt-1 mb-4">
-                    {wing.subtext}
-                  </p>
-
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {wing.description}
-                  </p>
-                </div>
-
-                <div className="mt-6 pt-4 border-t border-slate-100">
-                  <Link
-                    href="/admissions"
-                    className="inline-flex items-center gap-1 text-xs font-bold text-school-700 group-hover:text-school-900"
-                  >
-                    <span>Check Admission Criteria</span>
-                    <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <p className="text-center text-xs text-slate-400 mt-6 italic">
-            * Class offerings and admission seat matrices are subject to school administrative confirmation for each academic session.
-          </p>
-        </div>
-      </section>
+      {/* Classes Offered — A Little Bird's Journey to Great Heights */}
+      <BirdJourneyProgression />
 
       {/* Teaching & Learning Methodology */}
       <section className="py-16 sm:py-24 bg-slate-50 border-y border-slate-200">
