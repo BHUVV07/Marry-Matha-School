@@ -494,8 +494,8 @@ export const BirdJourneyProgression: React.FC = () => {
         {/* Story Heading */}
         <SectionHeading
           badge="A Little Bird's Journey to Great Heights"
-          title="Classes & Academic Progression"
-          subtitle="Every great journey begins with a little beginning — guiding young learners gently from their very first steps in the nest toward confident flight and limitless future horizons."
+          title="Classes & Growing Stages"
+          subtitle="Every great journey begins with a little beginning — helping children grow step by step from their first days in school toward confidence and bright future dreams."
         />
 
         {/* Continuous Connecting Journey Arc (Desktop) */}
@@ -666,7 +666,7 @@ export const BirdJourneyProgression: React.FC = () => {
         </div>
 
         <p className="text-center text-xs text-slate-400 mt-5 italic">
-          * Class offerings and admission seat matrices are subject to school administrative confirmation for each academic session.
+          * Class availability for each school year is confirmed by the school office.
         </p>
       </div>
     </section>

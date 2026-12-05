@@ -214,7 +214,7 @@ export const schoolConfig: SchoolConfig = {
         subtext: "Pre-KG, LKG & UKG (Running)",
         ageCriteria: "3 to 5 years",
         description:
-          "Joyful, activity-based early learning building foundational English phonics, motor skills, curiosity, and moral values in a safe, child-friendly space.",
+          "Happy, activity-based early learning that builds simple English reading, speaking, basic skills, curiosity, and good values in a safe, caring room.",
       },
       {
         id: "primary-running",
@@ -222,7 +222,7 @@ export const schoolConfig: SchoolConfig = {
         subtext: "Grades 1 to 3 (Currently Running)",
         ageCriteria: "6 to 8 years",
         description:
-          "English-medium education following the Karnataka State Government curriculum with dedicated communicative English instruction, numeracy, and smart-room learning.",
+          "English-medium classes following the Karnataka State Government syllabus, with special spoken English practice, maths, and Smart Room lessons.",
       },
       {
         id: "primary-expanding",
@@ -230,15 +230,15 @@ export const schoolConfig: SchoolConfig = {
         subtext: "Grades 4 & 5 (Admissions Open 2027–28)",
         ageCriteria: "9 to 10 years",
         description:
-          "Next-stage expansion welcoming admissions for 2027–2028, offering Science Lab, Maths Lab, Computer Lab, and holistic personality development.",
+          "Our next stage of growth for Grades 4 and 5, offering hands-on learning in our Science Lab, Maths Lab, Computer Lab, and all-round student activities.",
       },
       {
         id: "future-secondary",
         name: "Future High School Vision",
         subtext: "LKG to 10th Standard (Planned)",
-        ageCriteria: "Progressive Expansion",
+        ageCriteria: "Future Expansion",
         description:
-          "Continuously growing from Pre-KG–Grade 3 toward a complete LKG to 10th Standard Karnataka State curriculum institution serving Ripponpet and Hosanagara Taluk.",
+          "Growing step by step from Pre-KG–Grade 3 toward a full LKG to 10th Standard Karnataka State syllabus school serving Ripponpet and Hosanagara Taluk.",
       },
     ],
   },
