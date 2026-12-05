@@ -4,7 +4,6 @@ import Link from "next/link";
 import {
   BookOpen,
   ArrowRight,
-  ClipboardList,
   Award,
   FileCheck,
   BrainCircuit,
@@ -63,33 +62,6 @@ const studentSupportItems = [
     title: "Regular Parent Meetings",
     desc: "Friendly meetings with parents to talk about how their child is learning, behaving, and growing happily at school.",
     icon: Compass,
-  },
-];
-
-const assessmentCards = [
-  {
-    title: "Regular Classroom Assessments",
-    tag: "Everyday Learning",
-    description:
-      "Simple classwork checks, short quizzes, oral reading, projects, and lab activities that help teachers see how each child is doing every day.",
-    listLabel: "What We Look At:",
-    tags: ["Classwork", "Oral Reading", "Small Projects"],
-  },
-  {
-    title: "Mid-Term and Final Exams",
-    tag: "Twice a Year",
-    description:
-      "Scheduled term exams that help students revise what they have learned and build good writing and study habits.",
-    listLabel: "Includes:",
-    tags: ["Mid-Term Exam", "Final Annual Exam", "Practical Checks"],
-  },
-  {
-    title: "Sports and Other Activities",
-    tag: "All-Round Growth",
-    description:
-      "Observing each child's participation in games, yoga, art, cultural programmes, regular attendance, and kindness toward others.",
-    listLabel: "Activities Covered:",
-    tags: ["Sports & Yoga", "Art & Culture", "Good Conduct"],
   },
 ];
 
@@ -218,58 +190,6 @@ export default function AcademicsPage() {
                 </div>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* How We Assess Students */}
-      <section className="py-12 sm:py-16 bg-school-900 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-pattern-subtle opacity-10 pointer-events-none" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-          <SectionHeading
-            title="How We Assess Students"
-            subtitle="We check how well children understand their lessons through everyday classwork, regular exams, and school activities."
-            light
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {assessmentCards.map((item, idx) => (
-              <div
-                key={idx}
-                className="bg-school-950/70 border border-school-800 rounded-3xl p-6 sm:p-7 flex flex-col justify-between"
-              >
-                <div>
-                  <div className="flex items-center justify-between text-xs mb-3">
-                    <span className="font-semibold text-amber-300">
-                      {item.tag}
-                    </span>
-                    <ClipboardList className="w-4 h-4 text-school-400" />
-                  </div>
-                  <h3 className="text-lg font-bold text-white mb-2">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-school-100/85 leading-relaxed mb-5">
-                    {item.description}
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-school-800 space-y-2">
-                  <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
-                    {item.listLabel}
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {item.tags.map((tag, tIdx) => (
-                      <span
-                        key={tIdx}
-                        className="text-[11px] px-2.5 py-0.5 rounded-full bg-school-800 text-school-200 border border-school-700"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
