@@ -62,24 +62,24 @@ export default function EventsPage() {
         actions={
           <div className="flex flex-wrap gap-3">
             <Link
-              href="/admissions"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
             >
-              <span>Admissions Process</span>
+              <span>Contact Academic Office</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/contact"
+              href="/gallery"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-colors"
             >
-              <span>Contact Academic Office</span>
+              <span>Photo Gallery</span>
             </Link>
           </div>
         }
       />
 
       {/* Demonstration Content Notice */}
-      <section className="py-6 bg-slate-50 border-b border-slate-200">
+      <section className="py-4 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-start gap-3 text-xs text-slate-600">
             <AlertCircle className="w-4 h-4 text-school-700 shrink-0 mt-0.5" />
@@ -92,7 +92,7 @@ export default function EventsPage() {
       </section>
 
       {/* Main Events Section */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Institutional Rhythm"
@@ -337,9 +337,9 @@ export default function EventsPage() {
       )}
 
       {/* Annual Calendar Overview Card */}
-      <section className="py-14 sm:py-20 bg-slate-50 border-t border-slate-200">
+      <section className="py-10 sm:py-14 bg-slate-50 border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-soft flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-soft flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-2 text-center md:text-left">
               <span className="text-xs font-bold text-amber-700 uppercase tracking-wider">
                 Digital Ecosystem Integration

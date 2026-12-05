@@ -70,13 +70,9 @@ export const Navbar: React.FC = () => {
       {/* Top Notification Bar */}
       <div className="bg-school-900 text-slate-100 text-xs border-b border-school-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row justify-between items-center gap-2">
-          {/* Status badge */}
+          {/* School Info */}
           <div className="flex items-center gap-3">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full font-medium bg-amber-400/20 text-amber-300 border border-amber-400/30">
-              <Sparkles className="w-3 h-3 text-amber-400" />
-              {schoolConfig.admissions.statusLabel}
-            </span>
-            <span className="hidden md:inline-flex items-center gap-1 text-slate-300">
+            <span className="inline-flex items-center gap-1.5 text-slate-300">
               <Clock className="w-3 h-3 text-sky-400" />
               {schoolConfig.contact.timings.schoolHours}
             </span>
@@ -209,31 +205,24 @@ export const Navbar: React.FC = () => {
             })}
           </nav>
 
-          {/* Desktop CTAs */}
+          {/* Desktop CTA */}
           <div className="hidden sm:flex items-center gap-3 shrink-0">
             <Link
               href="/login"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl font-semibold text-sm text-school-800 bg-school-50 hover:bg-school-100 border border-school-200 transition-all duration-200 whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl font-semibold text-sm text-school-800 bg-school-50 hover:bg-school-100 border border-school-200 transition-all duration-200 whitespace-nowrap"
             >
               <Shield className="w-4 h-4 text-school-600 shrink-0" />
               <span>Portal Sign In</span>
-            </Link>
-            <Link
-              href="/admissions"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm text-white bg-school-700 hover:bg-school-800 shadow-soft transition-all duration-200 hover:shadow-card hover:-translate-y-0.5 focus:ring-2 focus:ring-school-600 whitespace-nowrap"
-            >
-              <span>Admissions Enquiry</span>
-              <ArrowRight className="w-4 h-4 shrink-0" />
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-2 xl:hidden">
             <Link
-              href="/admissions"
-              className="sm:hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-school-700 text-white"
+              href="/login"
+              className="sm:hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-school-50 text-school-800 border border-school-200"
             >
-              Enquire
+              Portal Sign In
             </Link>
             <button
               type="button"
@@ -303,16 +292,6 @@ export const Navbar: React.FC = () => {
                 </Link>
               ))}
             </div>
-          </div>
-
-          <div className="pt-3">
-            <Link
-              href="/admissions"
-              className="w-full flex items-center justify-center gap-2 py-3 rounded-xl font-bold text-sm text-white bg-school-700 hover:bg-school-800 shadow-sm"
-            >
-              <span>Submit Admission Enquiry</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
           </div>
         </div>
       )}

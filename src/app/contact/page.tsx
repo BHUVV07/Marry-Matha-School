@@ -111,25 +111,19 @@ export default function ContactPage() {
         breadcrumbs={[{ label: "Contact" }]}
         actions={
           <div className="flex flex-wrap gap-3">
-            <Link
-              href="/admissions"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
-            >
-              <span>Admissions Desk</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
             <a
               href="#contact-form"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
             >
               <span>Send Message</span>
+              <ArrowRight className="w-4 h-4" />
             </a>
           </div>
         }
       />
 
       {/* Main Contact Grid */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Get In Touch"
@@ -269,7 +263,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-bold text-sm">
-                      WhatsApp Admissions Connect
+                      WhatsApp School Connect
                     </h3>
                     <p className="text-[11px] text-emerald-700">
                       Instant enquiry channel for mobile users
@@ -279,7 +273,7 @@ export default function ContactPage() {
 
                 <p className="text-xs text-emerald-800 leading-relaxed">
                   {schoolConfig.contact.whatsApp.enabled ? (
-                    "Connect with our admissions desk on WhatsApp for quick guidance."
+                    "Connect with our school office on WhatsApp for quick guidance."
                   ) : (
                     <span>
                       <strong>Status: </strong>

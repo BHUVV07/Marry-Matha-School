@@ -28,7 +28,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   return (
     <section
       className={cn(
-        "relative overflow-hidden bg-gradient-school text-white py-14 sm:py-20 border-b border-school-800",
+        "relative overflow-hidden bg-gradient-school text-white py-10 sm:py-14 border-b border-school-800",
         className
       )}
     >
@@ -82,7 +82,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           {subtitle}
         </p>
 
-        {actions && <div className="mt-8 flex flex-wrap gap-4">{actions}</div>}
+        {actions && <div className="mt-6 flex flex-wrap gap-3">{actions}</div>}
       </div>
     </section>
   );

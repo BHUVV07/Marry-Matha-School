@@ -22,7 +22,7 @@ export const mainNavItems: NavItem[] = [
   { title: "Faculty", href: "/faculty" },
   { title: "Gallery", href: "/gallery" },
   { title: "Events", href: "/events" },
-  { title: "Admissions", href: "/admissions", badge: "Open" },
+  { title: "Admissions", href: "/admissions" },
   { title: "Contact", href: "/contact" },
 ];
 

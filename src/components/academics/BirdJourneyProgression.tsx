@@ -1,9 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, Feather, Sparkles } from "lucide-react";
+import { Feather, Sparkles } from "lucide-react";
 import { schoolConfig, ClassOffering } from "@/config/schoolInfo";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { cn } from "@/lib/utils";
@@ -489,7 +488,7 @@ export const BirdJourneyProgression: React.FC = () => {
   return (
     <section
       id="classes"
-      className="py-16 sm:py-24 bg-gradient-to-b from-white via-school-50/40 to-white overflow-hidden"
+      className="py-12 sm:py-16 bg-gradient-to-b from-white via-school-50/40 to-white overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Story Heading */}
@@ -622,7 +621,7 @@ export const BirdJourneyProgression: React.FC = () => {
                       {wing.name}
                     </h3>
                     <p className="text-xs font-bold text-amber-700 mt-1 mb-3">
-                      {wing.subtext}
+                      {wing.subtext.replace(" (Admissions Open 2027–28)", " (Next Academic Stage)")}
                     </p>
 
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -631,35 +630,22 @@ export const BirdJourneyProgression: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Retained Admission Footer */}
-                <div className="px-6 pb-6 pt-3">
-                  {/* Subtle progression bar */}
-                  <div className="mb-4">
-                    <div className="flex items-center justify-between text-[10px] text-slate-400 font-medium mb-1">
-                      <span>{meta.metaphor}</span>
-                      <span>Stage {index + 1}/4</span>
-                    </div>
-                    <div className="h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
-                      <div
-                        className={cn(
-                          "h-full rounded-full transition-all duration-500",
-                          index === 3
-                            ? "bg-gradient-to-r from-school-600 to-amber-500"
-                            : "bg-school-600"
-                        )}
-                        style={{ width: `${meta.altitudePercent}%` }}
-                      />
-                    </div>
+                {/* Stage Progression Footer */}
+                <div className="px-6 pb-5 pt-2">
+                  <div className="flex items-center justify-between text-[10px] text-slate-400 font-medium mb-1.5">
+                    <span>{meta.metaphor}</span>
+                    <span>Stage {index + 1}/4</span>
                   </div>
-
-                  <div className="pt-3 border-t border-slate-100">
-                    <Link
-                      href="/admissions"
-                      className="inline-flex items-center gap-1 text-xs font-bold text-school-700 group-hover:text-school-900"
-                    >
-                      <span>Check Admission Criteria</span>
-                      <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
-                    </Link>
+                  <div className="h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
+                    <div
+                      className={cn(
+                        "h-full rounded-full transition-all duration-500",
+                        index === 3
+                          ? "bg-gradient-to-r from-school-600 to-amber-500"
+                          : "bg-school-600"
+                      )}
+                      style={{ width: `${meta.altitudePercent}%` }}
+                    />
                   </div>
                 </div>
               </motion.div>
@@ -668,28 +654,15 @@ export const BirdJourneyProgression: React.FC = () => {
         </div>
 
         {/* Unifying Storytelling Motto Strip */}
-        <div className="mt-10 rounded-2xl bg-school-900 text-white px-6 py-5 sm:px-8 flex flex-col md:flex-row items-center justify-between gap-4 shadow-soft">
-          <div className="flex items-center gap-3 text-center md:text-left">
-            <div className="w-10 h-10 rounded-xl bg-amber-400/20 border border-amber-400/30 text-amber-300 flex items-center justify-center shrink-0">
-              <Sparkles className="w-5 h-5" />
+        <div className="mt-8 rounded-2xl bg-school-900 text-white px-6 py-4 sm:px-8 flex items-center justify-center text-center shadow-soft">
+          <div className="flex items-center gap-3">
+            <div className="w-9 h-9 rounded-xl bg-amber-400/20 border border-amber-400/30 text-amber-300 flex items-center justify-center shrink-0">
+              <Sparkles className="w-4 h-4" />
             </div>
-            <div>
-              <p className="text-sm sm:text-base font-bold text-white tracking-tight">
-                &ldquo;Every Great Journey Begins with a Little Beginning.&rdquo;
-              </p>
-              <p className="text-xs text-school-200 mt-0.5">
-                Admissions Open 2027–2028 from LKG to 5th Class • Call +91 81472 62014
-              </p>
-            </div>
+            <p className="text-sm sm:text-base font-bold text-white tracking-tight">
+              &ldquo;Every Great Journey Begins with a Little Beginning.&rdquo;
+            </p>
           </div>
-
-          <Link
-            href="/admissions"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shrink-0"
-          >
-            <span>Begin Your Child&apos;s Journey</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
         </div>
 
         <p className="text-center text-xs text-slate-400 mt-5 italic">

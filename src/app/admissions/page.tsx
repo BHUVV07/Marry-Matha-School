@@ -267,7 +267,7 @@ export default function AdmissionsPage() {
       />
 
       {/* Session Overview Banner */}
-      <section className="py-8 bg-school-50 border-b border-school-100">
+      <section className="py-5 bg-school-50 border-b border-school-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
@@ -284,7 +284,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* Admission Process Overview */}
-      <section id="process" className="py-16 sm:py-24 bg-white">
+      <section id="process" className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Roadmap"
@@ -325,7 +325,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* Required Document Checklist */}
-      <section className="py-16 sm:py-24 bg-slate-50 border-y border-slate-200">
+      <section className="py-12 sm:py-16 bg-slate-50 border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Document Verification"
@@ -384,7 +384,7 @@ export default function AdmissionsPage() {
 
       {/* Admission Enquiry Form Section */}
       <section id="enquiry" className="scroll-mt-20">
-        <div id="enquiry-form" className="py-16 sm:py-24 bg-white scroll-mt-20">
+        <div id="enquiry-form" className="py-12 sm:py-16 bg-white scroll-mt-20">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Online Application"
@@ -820,7 +820,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* Frequently Asked Questions (FAQ) */}
-      <section className="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+      <section className="py-12 sm:py-16 bg-slate-50 border-t border-slate-200">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Got Questions?"

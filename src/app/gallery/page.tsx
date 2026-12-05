@@ -70,24 +70,24 @@ export default function GalleryPage() {
         actions={
           <div className="flex flex-wrap gap-3">
             <Link
-              href="/admissions"
+              href="/facilities"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
             >
-              <span>Apply for Admissions</span>
+              <span>Campus Facilities</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/facilities"
+              href="/events"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-colors"
             >
-              <span>Campus Facilities</span>
+              <span>School Events</span>
             </Link>
           </div>
         }
       />
 
       {/* Media Policy Notice */}
-      <section className="py-6 bg-slate-50 border-b border-slate-200">
+      <section className="py-4 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-start gap-3 text-xs text-slate-600">
             <AlertCircle className="w-4 h-4 text-school-700 shrink-0 mt-0.5" />
@@ -100,7 +100,7 @@ export default function GalleryPage() {
       </section>
 
       {/* Gallery Showcase */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Moments & Milestones"
@@ -291,26 +291,6 @@ export default function GalleryPage() {
         </div>
       )}
 
-      {/* Campus Tour CTA */}
-      <section className="py-14 bg-school-50 border-t border-school-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-          <h3 className="text-xl sm:text-2xl font-bold text-school-900">
-            Want to See Our Campus in Person?
-          </h3>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-xl mx-auto">
-            Experience our classrooms, play areas, and laboratories firsthand. We welcome families to schedule a campus walkthrough.
-          </p>
-          <div className="pt-2">
-            <Link
-              href="/admissions"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm bg-school-700 text-white hover:bg-school-800 shadow-soft transition-colors"
-            >
-              <span>Schedule Campus Visit</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

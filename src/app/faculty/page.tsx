@@ -90,7 +90,7 @@ export default function FacultyPage() {
       />
 
       {/* Compliance / Transparency Notice */}
-      <section className="py-6 bg-slate-50 border-b border-slate-200">
+      <section className="py-4 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-start gap-3 text-xs text-slate-600">
             <AlertCircle className="w-4 h-4 text-school-700 shrink-0 mt-0.5" />
@@ -103,7 +103,7 @@ export default function FacultyPage() {
       </section>
 
       {/* Faculty Directory Section */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Faculty Directory"
@@ -351,7 +351,7 @@ export default function FacultyPage() {
       )}
 
       {/* Teaching Excellence & Ratio Commitments */}
-      <section className="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+      <section className="py-10 sm:py-14 bg-slate-50 border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-soft text-center">

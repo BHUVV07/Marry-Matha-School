@@ -73,24 +73,24 @@ export default function FacilitiesPage() {
         actions={
           <div className="flex flex-wrap gap-3">
             <Link
-              href="/admissions"
+              href="/gallery"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
             >
-              <span>Schedule a Campus Tour</span>
+              <span>View Photo Gallery</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/gallery"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-colors"
             >
-              <span>View Photo Gallery</span>
+              <span>Contact Campus Office</span>
             </Link>
           </div>
         }
       />
 
       {/* Verification Transparency Notice */}
-      <section className="py-5 bg-school-50 border-b border-school-100">
+      <section className="py-4 bg-school-50 border-b border-school-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-start gap-3 text-xs text-school-900 leading-relaxed">
             <ShieldCheck className="w-4 h-4 text-school-600 shrink-0 mt-0.5" />
@@ -103,7 +103,7 @@ export default function FacilitiesPage() {
       </section>
 
       {/* Main Facilities Section */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Campus Tour"
@@ -284,13 +284,7 @@ export default function FacilitiesPage() {
               </ul>
             </div>
 
-            <div className="flex items-center justify-between pt-4 border-t border-slate-100">
-              <Link
-                href="/admissions"
-                className="px-5 py-2.5 rounded-xl text-xs font-bold bg-school-700 text-white hover:bg-school-800 transition-colors shadow-soft"
-              >
-                Schedule Tour
-              </Link>
+            <div className="flex items-center justify-end pt-4 border-t border-slate-100">
               <button
                 type="button"
                 onClick={() => setSelectedFacility(null)}
@@ -304,9 +298,9 @@ export default function FacilitiesPage() {
       )}
 
       {/* Safety & Hygiene Protocol Callout */}
-      <section className="py-14 sm:py-20 bg-slate-50 border-t border-slate-200">
+      <section className="py-10 sm:py-14 bg-slate-50 border-t border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-soft grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-soft grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-8 space-y-3">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
@@ -324,13 +318,7 @@ export default function FacilitiesPage() {
                 href="/contact"
                 className="w-full text-center px-6 py-3 rounded-xl font-bold text-xs sm:text-sm bg-school-700 text-white hover:bg-school-800 shadow-soft transition-colors"
               >
-                Enquire About Campus Visit
-              </Link>
-              <Link
-                href="/admissions"
-                className="w-full text-center px-6 py-3 rounded-xl font-semibold text-xs sm:text-sm bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors"
-              >
-                Admissions Information
+                Contact Campus Office
               </Link>
             </div>
           </div>

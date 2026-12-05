@@ -110,24 +110,24 @@ export default function AcademicsPage() {
         actions={
           <div className="flex flex-wrap gap-3">
             <Link
-              href="/admissions"
+              href="#classes"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 transition-colors shadow-soft"
             >
-              <span>Enrol for 2027–28 (LKG–5th)</span>
+              <span>View Grade Wings</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="#classes"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-colors"
             >
-              <span>View Grade Wings</span>
+              <span>Contact Academic Office</span>
             </Link>
           </div>
         }
       />
 
       {/* Curriculum Information & Status Notice */}
-      <section className="py-12 bg-school-50/70 border-b border-school-100">
+      <section className="py-8 sm:py-10 bg-school-50/70 border-b border-school-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white p-6 sm:p-8 rounded-2xl border border-school-200 shadow-soft flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div className="flex items-start gap-4">
@@ -142,7 +142,7 @@ export default function AcademicsPage() {
                   English Medium • Managed by S.A.B.S. Sisters
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-2xl leading-relaxed">
-                  {schoolConfig.affiliationNotice} Currently running <strong>Pre-KG to Grade 3</strong> with <strong>110 students</strong>, opening admissions for <strong>LKG to 5th Class (2027–2028)</strong>, and progressing toward <strong>LKG to 10th Standard</strong>.
+                  {schoolConfig.affiliationNotice} Currently running <strong>Pre-KG to Grade 3</strong> with <strong>110 students</strong>, with progressive expansion planned through <strong>Grade 5</strong> and up to <strong>10th Standard</strong>.
                 </p>
               </div>
             </div>
@@ -161,7 +161,7 @@ export default function AcademicsPage() {
       <BirdJourneyProgression />
 
       {/* Teaching & Learning Methodology */}
-      <section className="py-16 sm:py-24 bg-slate-50 border-y border-slate-200">
+      <section className="py-12 sm:py-16 bg-slate-50 border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Pedagogical Model"
@@ -193,7 +193,7 @@ export default function AcademicsPage() {
       </section>
 
       {/* Academic Support & Student Care */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Student Success"
@@ -228,7 +228,7 @@ export default function AcademicsPage() {
       </section>
 
       {/* Examination & Assessment System */}
-      <section className="py-16 sm:py-24 bg-school-900 text-white relative overflow-hidden">
+      <section className="py-12 sm:py-16 bg-school-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-pattern-subtle opacity-10 pointer-events-none" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <SectionHeading
@@ -276,16 +276,6 @@ export default function AcademicsPage() {
                 </div>
               </div>
             ))}
-          </div>
-
-          <div className="mt-12 text-center">
-            <Link
-              href="/admissions"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl font-bold text-sm bg-amber-400 text-school-950 hover:bg-amber-300 shadow-card transition-all duration-200"
-            >
-              <span>Apply for Admission for the Upcoming Session</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
           </div>
         </div>
       </section>

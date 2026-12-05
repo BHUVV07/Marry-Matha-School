@@ -32,11 +32,11 @@ export default function NotFound() {
             <span>Return to School Home</span>
           </Link>
           <Link
-            href="/admissions"
+            href="/contact"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-xs sm:text-sm bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors"
           >
             <BookOpen className="w-4 h-4" />
-            <span>Admissions Portal</span>
+            <span>Contact Office</span>
           </Link>
         </div>
       </div>
