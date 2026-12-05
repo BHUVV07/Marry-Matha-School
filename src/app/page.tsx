@@ -1,27 +1,19 @@
 import React from "react";
-import { HomeHero } from "@/components/home/HomeHero";
-import { SchoolIntro } from "@/components/home/SchoolIntro";
-import { WhyChooseUs } from "@/components/home/WhyChooseUs";
-import { AdmissionCtaBanner } from "@/components/home/AdmissionCtaBanner";
-import { HomeContactOverview } from "@/components/home/HomeContactOverview";
+import { AradhanaSocietyHero } from "@/components/home/AradhanaSocietyHero";
+import { SabsCongregationSection } from "@/components/home/SabsCongregationSection";
+import { SisterSuperiorSection } from "@/components/home/SisterSuperiorSection";
 
 export default function HomePage() {
   return (
     <>
-      {/* Hero Section with school imagery & admissions CTAs */}
-      <HomeHero />
+      {/* 1. Primary Institutional Identity: ARADHANA SOCIETY */}
+      <AradhanaSocietyHero />
 
-      {/* School Introduction & Link to About */}
-      <SchoolIntro />
+      {/* 2. Sisters of Adoration of the Blessed Sacrament (S.A.B.S.) */}
+      <SabsCongregationSection />
 
-      {/* Why Choose Mary Matha English Medium School? */}
-      <WhyChooseUs />
-
-      {/* Admission Enquiry CTA Banner */}
-      <AdmissionCtaBanner />
-
-      {/* Contact Information Overview */}
-      <HomeContactOverview />
+      {/* 3. Message from the Sister Superior */}
+      <SisterSuperiorSection />
     </>
   );
 }
